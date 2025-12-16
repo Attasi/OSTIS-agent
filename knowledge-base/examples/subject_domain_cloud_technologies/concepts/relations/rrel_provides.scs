@@ -1,0 +1,7 @@
+rrel_provides
+<- sc_node_role_relation;
+=> nrel_main_idtf:
+    [предоставляет']
+    (*
+        <- lang_ru;;
+    *);;

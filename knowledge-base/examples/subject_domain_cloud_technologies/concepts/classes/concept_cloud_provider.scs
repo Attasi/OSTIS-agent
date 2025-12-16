@@ -1,0 +1,7 @@
+concept_cloud_provider
+<- sc_node_class;
+=> nrel_main_idtf:
+    [облачный провайдер]
+    (*
+        <- lang_ru;;
+    *);;

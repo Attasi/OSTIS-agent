@@ -1,0 +1,184 @@
+// program_for_searching_compute_services_by_user.scs
+// =================================================================================
+// ПРОГРАММА: Поиск вычислительных сервисов, используемых указанным пользователем
+// =================================================================================
+// НАЗНАЧЕНИЕ:
+// Программа ищет все вычислительные облачные сервисы (compute services),
+// которые использует указанный пользователь.
+//
+// ВХОДНЫЕ ПАРАМЕТРЫ:
+// .._user – пользователь, для которого ищутся сервисы.
+//
+// ВЫХОДНЫЕ ПАРАМЕТРЫ:
+// .._result_services – результирующее множество найденных вычислительных сервисов.
+//
+// АЛГОРИТМ:
+// 1. Создать пустое множество для результата.
+// 2. Проверить, что входной аргумент – экземпляр класса concept_cloud_user.
+// 3. Найти все сервисы, используемые этим пользователем (rrel_uses).
+// 4. Для каждого сервиса проверить, что его тип – "вычислительный" (type_compute).
+// 5. Добавить вычислительные сервисы в результирующее множество.
+// =================================================================================
+
+program_for_searching_compute_services_by_user
+=> nrel_main_idtf:
+    [Программа поиска вычислительных сервисов, используемых указанным пользователем]
+    (*
+        <- lang_ru;;
+    *);
+    [Program for searching compute services used by specified user]
+    (*
+        <- lang_en;;
+    *);
+<- scp_program;
+-> rrel_key_sc_element:
+    .._process;;
+
+program_for_searching_compute_services_by_user = [*
+    .._process
+    <- scp_process;
+
+    // ОБЪЯВЛЕНИЕ ВХОДНЫХ И ВЫХОДНЫХ ПАРАМЕТРОВ:
+    -> rrel_1:: rrel_in:: .._user;               // Пользователь
+    -> rrel_2:: rrel_out:: .._result_services;   // Результат: множество сервисов
+
+    <= nrel_decomposition_of_action::
+    [*
+        // ШАГ 1: ИНИЦИАЛИЗАЦИЯ РЕЗУЛЬТИРУЮЩЕГО МНОЖЕСТВА
+        -> .._init_result_set
+        (*
+            <- genElStr3;;
+            -> rrel_1:: rrel_assign:: rrel_scp_var:: rrel_const:: rrel_node:: rrel_structure:: .._result_services;;
+            -> rrel_2:: rrel_assign:: rrel_scp_var:: rrel_const_perm_pos_arc:: .._arc_result_to_class;;
+            -> rrel_3:: rrel_fixed:: rrel_scp_const:: concept_cloud_service;;
+            => nrel_goto:: .._check_user_class;;
+        *);;
+
+        // ШАГ 2: ПРОВЕРКА, ЧТО ВХОД – ПОЛЬЗОВАТЕЛЬ
+        -> .._check_user_class
+        (*
+            <- searchElStr3;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_const:: concept_cloud_user;;
+            -> rrel_2:: rrel_assign:: rrel_const_perm_pos_arc:: rrel_scp_var:: .._arc_class_to_user;;
+            -> rrel_3:: rrel_fixed:: rrel_scp_var:: .._user;;
+            => nrel_then:: .._print_user_ok;;
+            => nrel_else:: .._print_user_not_ok;;
+        *);;
+
+        -> .._print_user_ok
+        (*
+            <- printNl;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_const:: [Specified argument is cloud user];;
+            => nrel_goto:: .._find_used_services;;
+        *);;
+
+        // ШАГ 3: НАЙТИ ВСЕ СЕРВИСЫ, ИСПОЛЬЗУЕМЫЕ ПОЛЬЗОВАТЕЛЕМ
+        -> .._find_used_services
+        (*
+            <- searchSetStr5;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_var:: .._user;;
+            -> rrel_2:: rrel_assign:: rrel_scp_var:: rrel_const_perm_pos_arc:: .._arc_user_to_service;;
+            -> rrel_3:: rrel_assign:: rrel_scp_var:: rrel_const:: rrel_node:: .._service;;
+            -> rrel_4:: rrel_assign:: rrel_scp_var:: rrel_const_perm_pos_arc:: .._arc_to_arc_user_to_service;;
+            -> rrel_5:: rrel_fixed:: rrel_scp_const:: rrel_uses;;
+            -> rrel_set_3:: rrel_assign:: rrel_scp_var:: .._found_services;;
+            => nrel_then:: .._get_next_service;;
+            => nrel_else:: .._no_services_found;;
+        *);;
+
+        -> .._no_services_found
+        (*
+            <- printNl;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_const:: [User uses no services];;
+            => nrel_goto:: .._return_result;;
+        *);;
+
+        // ШАГ 4: ИЗВЛЕЧЬ СЕРВИС ИЗ МНОЖЕСТВА
+        -> .._get_next_service
+        (*
+            <- searchElStr3;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_var:: .._found_services;;
+            -> rrel_2:: rrel_assign:: rrel_scp_var:: rrel_const_perm_pos_arc:: .._arc_set_to_service;;
+            -> rrel_3:: rrel_assign:: rrel_scp_var:: .._service;;
+            => nrel_then:: .._pop_service_from_set;;
+            => nrel_else:: .._all_services_processed;;
+        *);;
+
+        -> .._pop_service_from_set
+        (*
+            <- eraseEl;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_var:: rrel_erase:: .._arc_set_to_service;;
+            => nrel_goto:: .._check_service_type;;
+        *);;
+
+        // ШАГ 5: ПРОВЕРИТЬ ТИП СЕРВИСА (вычислительный?)
+        -> .._check_service_type
+        (*
+            <- searchElStr5;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_var:: .._service;;
+            -> rrel_2:: rrel_assign:: rrel_scp_var:: rrel_const:: rrel_common_arc:: .._arc_service_to_type;;
+            -> rrel_3:: rrel_assign:: rrel_scp_var:: rrel_const:: rrel_node:: rrel_node_link:: .._service_type;;
+            -> rrel_4:: rrel_assign:: rrel_scp_var:: rrel_const_perm_pos_arc:: .._arc_to_arc_service_to_type;;
+            -> rrel_5:: rrel_fixed:: rrel_scp_const:: nrel_service_type;;
+            => nrel_then:: .._compare_type;;
+            => nrel_else:: .._next_service;;
+        *);;
+
+        -> .._compare_type
+        (*
+            <- ifCoin;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_var:: .._service_type;;
+            -> rrel_2:: rrel_fixed:: rrel_scp_const:: type_compute;;
+            => nrel_then:: .._add_service_to_result;;
+            => nrel_else:: .._next_service;;
+        *);;
+
+        // ШАГ 6: ДОБАВИТЬ СЕРВИС В РЕЗУЛЬТАТ
+        -> .._add_service_to_result
+        (*
+            <- genElStr3;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_var:: .._result_services;;
+            -> rrel_2:: rrel_assign:: rrel_scp_var:: rrel_const_perm_pos_arc:: .._arc_result_to_service;;
+            -> rrel_3:: rrel_fixed:: rrel_scp_var:: .._service;;
+            => nrel_goto:: .._print_service_added;;
+        *);;
+
+        -> .._print_service_added
+        (*
+            <- printNl;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_const:: [Compute service added to result];;
+            => nrel_goto:: .._next_service;;
+        *);;
+
+        -> .._next_service
+        (*
+            => nrel_goto:: .._get_next_service;;
+        *);;
+
+        -> .._all_services_processed
+        (*
+            <- printNl;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_const:: [All services processed];;
+            => nrel_goto:: .._cleanup_sets;;
+        *);;
+
+        -> .._cleanup_sets
+        (*
+            <- eraseEl;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_var:: rrel_erase:: .._found_services;;
+            => nrel_goto:: .._return_result;;
+        *);;
+
+        -> .._print_user_not_ok
+        (*
+            <- printNl;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_const:: [Specified argument is NOT a cloud user];;
+            => nrel_goto:: .._return_result;;
+        *);;
+
+        -> .._return_result
+        (*
+            <- return;;
+        *);;
+    *];;
+*];;

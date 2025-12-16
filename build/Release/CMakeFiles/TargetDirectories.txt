@@ -1,0 +1,13 @@
+/home/stasik/ostis-example-app/build/Release/CMakeFiles/edit_cache.dir
+/home/stasik/ostis-example-app/build/Release/CMakeFiles/rebuild_cache.dir
+/home/stasik/ostis-example-app/build/Release/problem-solver/CMakeFiles/edit_cache.dir
+/home/stasik/ostis-example-app/build/Release/problem-solver/CMakeFiles/rebuild_cache.dir
+/home/stasik/ostis-example-app/build/Release/problem-solver/cxx/CMakeFiles/edit_cache.dir
+/home/stasik/ostis-example-app/build/Release/problem-solver/cxx/CMakeFiles/rebuild_cache.dir
+/home/stasik/ostis-example-app/build/Release/problem-solver/cxx/example-module/CMakeFiles/example-module.dir
+/home/stasik/ostis-example-app/build/Release/problem-solver/cxx/example-module/CMakeFiles/edit_cache.dir
+/home/stasik/ostis-example-app/build/Release/problem-solver/cxx/example-module/CMakeFiles/rebuild_cache.dir
+/home/stasik/ostis-example-app/build/Release/problem-solver/cxx/camera-module/CMakeFiles/camera-module.dir
+/home/stasik/ostis-example-app/build/Release/problem-solver/cxx/camera-module/CMakeFiles/camera_module-tests.dir
+/home/stasik/ostis-example-app/build/Release/problem-solver/cxx/camera-module/CMakeFiles/edit_cache.dir
+/home/stasik/ostis-example-app/build/Release/problem-solver/cxx/camera-module/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,54 @@
+@search_provider_services_with_types_template = {
+    rrel_init_template: {
+        rrel_template: [*
+            @input_param1 = (.._provider <-_ concept_cloud_provider);;
+            rrel_provides _-> (.._provider _-> .._service);;
+            @output_param1 = (.._service <-_ concept_cloud_service);;
+        *];
+        rrel_template_input_params: {
+            @input_param1
+        };
+        rrel_template_output_params: {
+            @output_param1
+        }
+    } (* <- nrel_search_set_template;; *);
+    rrel_next_template: {
+        rrel_init_template: {
+            rrel_template: [*
+                @input_param1 = (.._service <-_ concept_cloud_service);;
+                nrel_main_idtf _-> (.._service _=> .._service_name);;
+                @output_param1 = (.._service_name <-_ lang_ru);;
+            *];
+            rrel_template_input_params: {
+                @input_param1
+            };
+            rrel_template_output_params: {
+                @output_param1
+            }
+        } (* <- nrel_search_set_template;; *);
+        rrel_next_template: {
+            rrel_init_template: {
+                rrel_template: [*
+                    @input_param1 = (.._service <-_ concept_cloud_service);;
+                    nrel_service_type _-> (.._service _=> .._service_type);;
+                    nrel_main_idtf _-> (.._service_type _=> .._type_name);;
+                    @output_param1 = (.._type_name <-_ lang_ru);;
+                *];
+                rrel_template_input_params: {
+                    @input_param1
+                };
+                rrel_template_output_params: {
+                    @output_param1
+                }
+            } (* <- nrel_search_template;; *)
+        } (* <- nrel_fixed_search_strategy_template;; *)
+    } (* <- nrel_fixed_search_strategy_template;; *)
+};;
+
+@search_provider_services_with_types_template
+<- nrel_fixed_search_strategy_template;
+=> nrel_main_idtf:
+    [Шаблон поиска сервисов провайдера с их типами]
+    (*
+        <- lang_ru;;
+    *);;

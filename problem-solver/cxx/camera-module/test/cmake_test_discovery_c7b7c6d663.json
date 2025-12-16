@@ -1,0 +1,22 @@
+{
+  "tests": 2,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "AgentTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "MinCamerasSuccess",
+          "file": "\/home\/stasik\/ostis-example-app\/problem-solver\/cxx\/camera-module\/test\/camera_agent_tests.cpp",
+          "line": 8
+        },
+        {
+          "name": "NoZones",
+          "file": "\/home\/stasik\/ostis-example-app\/problem-solver\/cxx\/camera-module\/test\/camera_agent_tests.cpp",
+          "line": 71
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+concept_camera
+<- sc_node_class;
+=> nrel_main_idtf: [камера] (* <- lang_ru;; *);
+    [camera] (* <- lang_en;; *);;
+
+concept_zone
+<- sc_node_class;
+=> nrel_main_idtf: [зона] (* <- lang_ru;; *);
+    [zone] (* <- lang_en;; *);;
+
+nrel_covers
+<- sc_node_non_role_relation;
+=> nrel_main_idtf: [охватывает*] (* <- lang_ru;; *);
+    [covers*] (* <- lang_en;; *);
+=> nrel_first_domain: concept_camera;
+=> nrel_second_domain: concept_zone;;
+
+action_find_min_cameras
+<- sc_node_class;
+<- concept_class;
+=> nrel_main_idtf: [действие: найти минимальный набор камер] (* <- lang_ru;; *);
+    [action: find minimum camera set] (* <- lang_en;; *);
+<= nrel_inclusion: concept_information_action;;
+
+camera_P1
+<- concept_camera;
+=> nrel_main_idtf: [Камера P1] (* <- lang_ru;; *);;
+
+camera_P2
+<- concept_camera;
+=> nrel_main_idtf: [Камера P2] (* <- lang_ru;; *);;
+
+camera_P3
+<- concept_camera;
+=> nrel_main_idtf: [Камера P3] (* <- lang_ru;; *);;
+
+camera_P4
+<- concept_camera;
+=> nrel_main_idtf: [Камера P4] (* <- lang_ru;; *);;
+
+camera_P5
+<- concept_camera;
+=> nrel_main_idtf: [Камера P5] (* <- lang_ru;; *);;
+
+zone_Z1
+<- concept_zone;
+=> nrel_main_idtf: [Зона Z1] (* <- lang_ru;; *);;
+
+zone_Z2
+<- concept_zone;
+=> nrel_main_idtf: [Зона Z2] (* <- lang_ru;; *);;
+
+zone_Z3
+<- concept_zone;
+=> nrel_main_idtf: [Зона Z3] (* <- lang_ru;; *);;
+
+zone_Z4
+<- concept_zone;
+=> nrel_main_idtf: [Зона Z4] (* <- lang_ru;; *);;
+
+zone_Z5
+<- concept_zone;
+=> nrel_main_idtf: [Зона Z5] (* <- lang_ru;; *);;
+
+zone_Z6
+<- concept_zone;
+=> nrel_main_idtf: [Зона Z6] (* <- lang_ru;; *);;
+
+camera_P1 => nrel_covers: zone_Z1; zone_Z2; zone_Z3;;
+
+camera_P2 => nrel_covers: zone_Z2; zone_Z4;;
+
+camera_P3 => nrel_covers: zone_Z3; zone_Z4; zone_Z5;;
+
+camera_P4 => nrel_covers: zone_Z5; zone_Z6;;
+
+camera_P5 => nrel_covers: zone_Z5; zone_Z6;;

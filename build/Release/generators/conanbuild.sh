@@ -1,0 +1,1 @@
+. "/home/stasik/ostis-example-app/build/Release/generators/conanbuildenv-release-x86_64.sh"

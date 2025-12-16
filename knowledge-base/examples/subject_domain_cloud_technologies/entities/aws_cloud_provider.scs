@@ -1,0 +1,66 @@
+AWS
+<- concept_cloud_provider;
+=> nrel_main_idtf:
+    [Amazon Web Services]
+    (*
+        <- lang_ru;;
+    *);
+-> rrel_provides:
+    service_ec2;
+    service_s3;
+    service_lambda;;
+
+service_ec2
+=> nrel_main_idtf:
+    [Amazon EC2]
+    (*
+        <- lang_ru;;
+    *);
+<- concept_cloud_service;
+=> nrel_service_type:
+    type_compute;
+-> rrel_uses:
+    user_alice;
+    user_bob;;
+
+service_s3
+=> nrel_main_idtf:
+    [Amazon S3]
+    (*
+        <- lang_ru;;
+    *);
+<- concept_cloud_service;
+=> nrel_service_type:
+    type_storage;
+-> rrel_uses:
+    user_alice;
+    user_charlie;;
+
+service_lambda
+=> nrel_main_idtf:
+    [AWS Lambda]
+    (*
+        <- lang_ru;;
+    *);
+<- concept_cloud_service;
+=> nrel_service_type:
+    type_compute;
+-> rrel_uses:
+    user_bob;
+    user_charlie;;
+
+type_compute
+<- concept_service_type;
+=> nrel_main_idtf:
+    [вычислительный сервис]
+    (*
+        <- lang_ru;;
+    *);;
+
+type_storage
+<- concept_service_type;
+=> nrel_main_idtf:
+    [сервис хранения]
+    (*
+        <- lang_ru;;
+    *);;

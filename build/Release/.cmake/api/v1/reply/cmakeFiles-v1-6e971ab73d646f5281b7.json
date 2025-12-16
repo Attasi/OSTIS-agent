@@ -1,0 +1,446 @@
+{
+	"globsDependent" : 
+	[
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/camera-module/*.cpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/camera-module/camera_module.cpp"
+			]
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/camera-module/*.hpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/camera-module/camera_module.hpp"
+			]
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/camera-module/agent/*.cpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/camera-module/agent/find_min_cameras_agent.cpp"
+			]
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/camera-module/agent/*.hpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/camera-module/agent/find_min_cameras_agent.hpp",
+				"/home/stasik/ostis-example-app/problem-solver/cxx/camera-module/agent/utils.hpp"
+			]
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/camera-module/keynodes/*.hpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/camera-module/keynodes/camera_keynodes.hpp"
+			]
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/camera-module/test/*.cpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/camera-module/test/camera_agent_tests.cpp"
+			]
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/example-module/*.cpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/exampleModule.cpp"
+			]
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/example-module/*.hpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/exampleModule.hpp"
+			]
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/example-module/agents/*.cpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/agents/ExampleInferenceAgent.cpp",
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/agents/IsomorphicSearchAgent.cpp",
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/agents/PathSearchAgent.cpp",
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/agents/SubdividingSearchAgent.cpp"
+			]
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/example-module/agents/*.hpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/agents/ExampleInferenceAgent.hpp",
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/agents/IsomorphicSearchAgent.hpp",
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/agents/PathSearchAgent.hpp",
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/agents/SubdividingSearchAgent.hpp"
+			]
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/example-module/keynodes/*.hpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/keynodes/Keynodes.hpp"
+			]
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/example-module/searcher/*.cpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/searcher/PathSearcher.cpp"
+			]
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/example-module/searcher/*.hpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/searcher/PathSearcher.hpp"
+			]
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/example-module/structures/*.cpp",
+			"listDirectories" : true,
+			"paths" : []
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/example-module/structures/*.hpp",
+			"listDirectories" : true,
+			"paths" : []
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/example-module/utils/*.cpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/utils/NumberUtils.cpp",
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/utils/TemplateUtils.cpp"
+			]
+		},
+		{
+			"expression" : "/home/stasik/ostis-example-app/problem-solver/cxx/example-module/utils/*.hpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/utils/NumberUtils.hpp",
+				"/home/stasik/ostis-example-app/problem-solver/cxx/example-module/utils/TemplateUtils.hpp"
+			]
+		}
+	],
+	"inputs" : 
+	[
+		{
+			"path" : "CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Release/CMakeFiles/4.2.0/CMakeSystem.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Release/generators/conan_toolchain.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Platform/Linux-Initialize.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Release/CMakeFiles/4.2.0/CMakeCCompiler.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Release/CMakeFiles/4.2.0/CMakeCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeGenericSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Platform/Linux.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Platform/UnixPaths.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Compiler/GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Platform/Linux-GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Platform/Linux-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Internal/CMakeCLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Linker/GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Linker/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeCXXInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Platform/Linux-GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Platform/Linux-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Linker/GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Linker/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/stasik/.conan2/p/b/sc-ma06774013e2dfc/p/lib/cmake/sc-machine/sc-machine-config-version.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/stasik/.conan2/p/b/sc-ma06774013e2dfc/p/lib/cmake/sc-machine/sc-machine-config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/stasik/.conan2/p/b/sc-ma06774013e2dfc/p/lib/cmake/sc-machine/sc-machineTargets.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/stasik/.conan2/p/b/sc-ma06774013e2dfc/p/lib/cmake/sc-machine/sc-machineTargets-release.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/stasik/.conan2/p/scl-mb0c175e6a1b21/p/lib/cmake/scl-machine/scl-machine-config-version.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/stasik/.conan2/p/scl-mb0c175e6a1b21/p/lib/cmake/scl-machine/scl-machine-config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/stasik/.conan2/p/scl-mb0c175e6a1b21/p/lib/cmake/scl-machine/scl-machineTargets.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/stasik/.conan2/p/scl-mb0c175e6a1b21/p/lib/cmake/scl-machine/scl-machineTargets-release.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/stasik/.conan2/p/ps-cobbe22066bd87d/p/lib/cmake/ps-common-lib/ps-common-lib-config-version.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/stasik/.conan2/p/ps-cobbe22066bd87d/p/lib/cmake/ps-common-lib/ps-common-lib-config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/stasik/.conan2/p/ps-cobbe22066bd87d/p/lib/cmake/ps-common-lib/ps-common-lib-targets.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/home/stasik/.conan2/p/ps-cobbe22066bd87d/p/lib/cmake/ps-common-lib/ps-common-lib-targets-release.cmake"
+		},
+		{
+			"path" : "problem-solver/CMakeLists.txt"
+		},
+		{
+			"path" : "problem-solver/cxx/CMakeLists.txt"
+		},
+		{
+			"path" : "problem-solver/cxx/example-module/CMakeLists.txt"
+		},
+		{
+			"path" : "problem-solver/cxx/camera-module/CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Release/generators/GTestConfigVersion.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Release/generators/GTestConfig.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Release/generators/cmakedeps_macros.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Release/generators/GTestTargets.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Release/generators/GTest-release-x86_64-data.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Release/generators/GTest-Target-release.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/home/stasik/.local/share/pipx/venvs/cmake/lib/python3.12/site-packages/cmake/data/share/cmake-4.2/Modules/GoogleTest.cmake"
+		}
+	],
+	"kind" : "cmakeFiles",
+	"paths" : 
+	{
+		"build" : "/home/stasik/ostis-example-app/build/Release",
+		"source" : "/home/stasik/ostis-example-app"
+	},
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 1
+	}
+}

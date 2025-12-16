@@ -1,0 +1,46 @@
+{
+    "version": 3,
+    "vendor": {
+        "conan": {}
+    },
+    "cmakeMinimumRequired": {
+        "major": 3,
+        "minor": 15,
+        "patch": 0
+    },
+    "configurePresets": [
+        {
+            "name": "conan-release",
+            "displayName": "'conan-release' config",
+            "description": "'conan-release' configure using 'Unix Makefiles' generator",
+            "generator": "Unix Makefiles",
+            "cacheVariables": {
+                "CMAKE_POLICY_DEFAULT_CMP0091": "NEW",
+                "CMAKE_BUILD_TYPE": "Release"
+            },
+            "toolchainFile": "generators/conan_toolchain.cmake",
+            "binaryDir": "/home/stasik/ostis-example-app/build/Release"
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "conan-release",
+            "configurePreset": "conan-release",
+            "jobs": 16
+        }
+    ],
+    "testPresets": [
+        {
+            "name": "conan-release",
+            "configurePreset": "conan-release",
+            "execution": {
+                "jobs": 16
+            },
+            "environment": {
+                "LD_LIBRARY_PATH": "/home/stasik/.conan2/p/scl-mb0c175e6a1b21/p/lib:/home/stasik/.conan2/p/ps-cobbe22066bd87d/p/lib:/home/stasik/.conan2/p/b/sc-ma06774013e2dfc/p/lib:$penv{LD_LIBRARY_PATH}",
+                "DYLD_LIBRARY_PATH": "/home/stasik/.conan2/p/scl-mb0c175e6a1b21/p/lib:/home/stasik/.conan2/p/ps-cobbe22066bd87d/p/lib:/home/stasik/.conan2/p/b/sc-ma06774013e2dfc/p/lib:$penv{DYLD_LIBRARY_PATH}",
+                "PATH": "/home/stasik/.conan2/p/b/sc-ma06774013e2dfc/p/bin:$penv{PATH}"
+            }
+        }
+    ]
+}

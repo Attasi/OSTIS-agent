@@ -1,0 +1,23 @@
+user_alice
+<- concept_cloud_user;
+=> nrel_user_name:
+    [Алиса]
+    (*
+        <- lang_ru;;
+    *);;
+
+user_bob
+<- concept_cloud_user;
+=> nrel_user_name:
+    [Боб]
+    (*
+        <- lang_ru;;
+    *);;
+
+user_charlie
+<- concept_cloud_user;
+=> nrel_user_name:
+    [Чарли]
+    (*
+        <- lang_ru;;
+    *);;

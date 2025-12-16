@@ -1,0 +1,7 @@
+concept_service_type
+<- sc_node_class;
+=> nrel_main_idtf:
+    [тип облачного сервиса]
+    (*
+        <- lang_ru;;
+    *);;

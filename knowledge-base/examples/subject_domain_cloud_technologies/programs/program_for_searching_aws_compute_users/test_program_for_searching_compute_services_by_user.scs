@@ -1,0 +1,90 @@
+// test_program_for_searching_compute_services_by_user.scs
+test_program_for_searching_compute_services_by_user = [*
+    .._process
+    <- scp_process;
+
+    // ОБЪЯВЛЕНИЕ ВХОДНЫХ И ВЫХОДНЫХ ПАРАМЕТРОВ:
+    -> rrel_1:: rrel_in:: .._user_param;
+    -> rrel_2:: rrel_out:: .._test_result;
+
+    <= nrel_decomposition_of_action::
+    [*
+        // ШАГ 1: СОЗДАНИЕ СТРУКТУРЫ ПАРАМЕТРОВ ДЛЯ ВЫЗОВА
+        -> .._create_params_struct
+        (*
+            <- genElStr3;;
+            -> rrel_1:: rrel_assign:: rrel_scp_var:: rrel_const:: rrel_node:: rrel_structure:: .._params_struct;;
+            -> rrel_2:: rrel_assign:: rrel_scp_var:: rrel_const_perm_pos_arc:: .._arc_params_to_arg1;;
+            -> rrel_3:: rrel_fixed:: rrel_scp_const:: user_alice;;
+            => nrel_goto:: .._add_second_param;;
+        *);;
+
+        // ШАГ 2: ДОБАВЛЕНИЕ ВТОРОГО ПАРАМЕТРА
+        -> .._add_second_param
+        (*
+            <- genElStr3;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_var:: .._params_struct;;
+            -> rrel_2:: rrel_assign:: rrel_scp_var:: rrel_const_perm_pos_arc:: .._arc_params_to_arg2;;
+            -> rrel_3:: rrel_assign:: rrel_scp_var:: .._result_set;;
+            => nrel_goto:: .._call_main_program;;
+        *);;
+
+        // ШАГ 3: ВЫЗОВ ОСНОВНОЙ ПРОГРАММЫ
+        -> .._call_main_program
+        (*
+            <- call;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_const:: program_for_searching_compute_services_by_user;;
+            -> rrel_2:: rrel_fixed:: rrel_scp_var:: .._params_struct;;
+            -> rrel_3:: rrel_assign:: rrel_scp_var:: .._descriptor;;
+            => nrel_goto:: .._wait_for_result;;
+        *);;
+
+        // ШАГ 4: ОЖИДАНИЕ ЗАВЕРШЕНИЯ ВЫЗВАННОЙ ПРОГРАММЫ
+        -> .._wait_for_result
+        (*
+            <- waitReturn;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_var:: .._descriptor;;
+            => nrel_goto:: .._print_success_message;;
+        *);;
+
+        // ШАГ 5: ВЫВОД СООБЩЕНИЯ ОБ УСПЕХЕ
+        -> .._print_success_message
+        (*
+            <- printNl;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_const:: [Program executed successfully. Result:];;
+            => nrel_goto:: .._print_result_set;;
+        *);;
+
+        // ШАГ 6: ВЫВОД РЕЗУЛЬТИРУЮЩЕГО МНОЖЕСТВА
+        -> .._print_result_set
+        (*
+            <- printEl;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_var:: .._result_set;;
+            => nrel_goto:: .._save_final_result;;
+        *);;
+
+        // ШАГ 7: СОХРАНЕНИЕ ФИНАЛЬНОГО РЕЗУЛЬТАТА
+        -> .._save_final_result
+        (*
+            <- genElStr3;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_var:: .._test_result;;
+            -> rrel_2:: rrel_assign:: rrel_scp_var:: rrel_const_perm_pos_arc:: .._arc_result_link;;
+            -> rrel_3:: rrel_fixed:: rrel_scp_var:: .._result_set;;
+            => nrel_goto:: .._print_final_message;;
+        *);;
+
+        // ШАГ 8: ФИНАЛЬНОЕ СООБЩЕНИЕ
+        -> .._print_final_message
+        (*
+            <- printNl;;
+            -> rrel_1:: rrel_fixed:: rrel_scp_const:: [Test program completed.];;
+            => nrel_goto:: .._return_from_test;;
+        *);;
+
+        // ШАГ 9: ВОЗВРАТ ИЗ ТЕСТОВОЙ ПРОГРАММЫ
+        -> .._return_from_test
+        (*
+            <- return;;
+        *);;
+    *];;
+*];;

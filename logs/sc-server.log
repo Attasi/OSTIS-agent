@@ -1,0 +1,2 @@
+[1m[19:53:49][Error]:[0m [sc-server] handle_read_frame error: websocketpp.transport:7 (End of File)
+[1m[19:53:56][Info]:[0m [sc-server] Apply logger

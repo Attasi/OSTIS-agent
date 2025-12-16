@@ -1,0 +1,5 @@
+if(EXISTS "/home/stasik/ostis-example-app/build/Release/problem-solver/cxx/camera-module/camera_module-tests[1]_tests.cmake")
+  include("/home/stasik/ostis-example-app/build/Release/problem-solver/cxx/camera-module/camera_module-tests[1]_tests.cmake")
+else()
+  add_test(camera_module-tests_NOT_BUILT camera_module-tests_NOT_BUILT)
+endif()

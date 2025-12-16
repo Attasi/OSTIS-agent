@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/stasik/ostis-example-app/build/Release/cmake_install.cmake",
+		"/home/stasik/ostis-example-app/build/Release/problem-solver/cmake_install.cmake",
+		"/home/stasik/ostis-example-app/build/Release/problem-solver/cxx/cmake_install.cmake",
+		"/home/stasik/ostis-example-app/build/Release/problem-solver/cxx/example-module/cmake_install.cmake",
+		"/home/stasik/ostis-example-app/build/Release/problem-solver/cxx/camera-module/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

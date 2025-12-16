@@ -1,0 +1,433 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 4,
+					"id" : "CONAN_LIB::gtest_GTest_gmock_gmock_RELEASE::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-CONAN_LIB__gtest_GTest_gmock_gmock_RELEASE-Release-ebc1a94f675e50f8b982.json",
+					"name" : "CONAN_LIB::gtest_GTest_gmock_gmock_RELEASE",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "CONAN_LIB::gtest_GTest_gmock_main_gmock_main_RELEASE::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-CONAN_LIB__gtest_GTest_gmock_main_gmock_main_RELEASE-Release-39d27be9235cd38f6f26.json",
+					"name" : "CONAN_LIB::gtest_GTest_gmock_main_gmock_main_RELEASE",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "CONAN_LIB::gtest_GTest_gtest_gtest_RELEASE::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-CONAN_LIB__gtest_GTest_gtest_gtest_RELEASE-Release-16d863f72a18f70cf701.json",
+					"name" : "CONAN_LIB::gtest_GTest_gtest_gtest_RELEASE",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "CONAN_LIB::gtest_GTest_gtest_main_gtest_main_RELEASE::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-CONAN_LIB__gtest_GTest_gtest_main_gtest_main_RELEASE-Release-052f490fe788edf31b99.json",
+					"name" : "CONAN_LIB::gtest_GTest_gtest_main_gtest_main_RELEASE",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "CONAN_LIB::gtest_gmock_RELEASE::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-CONAN_LIB__gtest_gmock_RELEASE-Release-2503a2bc7e02a04c9d32.json",
+					"name" : "CONAN_LIB::gtest_gmock_RELEASE",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "CONAN_LIB::gtest_gmock_main_RELEASE::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-CONAN_LIB__gtest_gmock_main_RELEASE-Release-0552c5d09354799f2076.json",
+					"name" : "CONAN_LIB::gtest_gmock_main_RELEASE",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "CONAN_LIB::gtest_gtest_RELEASE::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-CONAN_LIB__gtest_gtest_RELEASE-Release-f1a90fd39e531302fa33.json",
+					"name" : "CONAN_LIB::gtest_gtest_RELEASE",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "CONAN_LIB::gtest_gtest_main_RELEASE::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-CONAN_LIB__gtest_gtest_main_RELEASE-Release-c0b3d086a18b3b0c2013.json",
+					"name" : "CONAN_LIB::gtest_gtest_main_RELEASE",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "GTest::GTest::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-GTest__GTest-Release-4034cbe8e1695939655b.json",
+					"name" : "GTest::GTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "GTest::Main::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-GTest__Main-Release-d0ef74d79935c6b058aa.json",
+					"name" : "GTest::Main",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "GTest::gmock::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-GTest__gmock-Release-581f161ebfde9e71daab.json",
+					"name" : "GTest::gmock",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "GTest::gmock_main::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-GTest__gmock_main-Release-fc965582fc64c81bfff0.json",
+					"name" : "GTest::gmock_main",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "GTest::gtest::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-GTest__gtest-Release-5e62b9059335eae45bda.json",
+					"name" : "GTest::gtest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "GTest::gtest_main::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-GTest__gtest_main-Release-7a2f9170ee3f95dcb904.json",
+					"name" : "GTest::gtest_main",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "gtest::gtest::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-gtest__gtest-Release-aee4aacc0bde4a9dc95e.json",
+					"name" : "gtest::gtest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "gtest_DEPS_TARGET::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-gtest_DEPS_TARGET-Release-5a29ac7c24c0f760af2d.json",
+					"name" : "gtest_DEPS_TARGET",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "gtest_GTest_gmock_DEPS_TARGET::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-gtest_GTest_gmock_DEPS_TARGET-Release-445badc342e399cb8607.json",
+					"name" : "gtest_GTest_gmock_DEPS_TARGET",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "gtest_GTest_gmock_main_DEPS_TARGET::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-gtest_GTest_gmock_main_DEPS_TARGET-Release-dc25320f0b80d8a18892.json",
+					"name" : "gtest_GTest_gmock_main_DEPS_TARGET",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "gtest_GTest_gtest_DEPS_TARGET::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-gtest_GTest_gtest_DEPS_TARGET-Release-bca7c8087b0b5cb7c9ac.json",
+					"name" : "gtest_GTest_gtest_DEPS_TARGET",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "gtest_GTest_gtest_main_DEPS_TARGET::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-gtest_GTest_gtest_main_DEPS_TARGET-Release-acc1a7bfc8bcb7df39fb.json",
+					"name" : "gtest_GTest_gtest_main_DEPS_TARGET",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ps-common-lib::common-utils::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ps-common-lib__common-utils-Release-ca3fd3b6d93da55cdf6b.json",
+					"name" : "ps-common-lib::common-utils",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sc-machine::sc-agents-common::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sc-machine__sc-agents-common-Release-16a52d1d06613712adf4.json",
+					"name" : "sc-machine::sc-agents-common",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sc-machine::sc-builder::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sc-machine__sc-builder-Release-5a13dc6d0d60472d0bc1.json",
+					"name" : "sc-machine::sc-builder",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sc-machine::sc-builder-lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sc-machine__sc-builder-lib-Release-6177c61ff2afcc48613f.json",
+					"name" : "sc-machine::sc-builder-lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sc-machine::sc-config::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sc-machine__sc-config-Release-fa5f304cb7e1dce2e8ae.json",
+					"name" : "sc-machine::sc-config",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sc-machine::sc-core::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sc-machine__sc-core-Release-56db70b126734261a0d6.json",
+					"name" : "sc-machine::sc-core",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sc-machine::sc-machine::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sc-machine__sc-machine-Release-4653303c9b31e2086000.json",
+					"name" : "sc-machine::sc-machine",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sc-machine::sc-machine-runner::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sc-machine__sc-machine-runner-Release-a183ef727f28521057c0.json",
+					"name" : "sc-machine::sc-machine-runner",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sc-machine::sc-memory::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sc-machine__sc-memory-Release-364b47402cd3ae493346.json",
+					"name" : "sc-machine::sc-memory",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scl-machine::inference::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scl-machine__inference-Release-3401ea659a21b71714f0.json",
+					"name" : "scl-machine::inference",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scl-machine::inference-object::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scl-machine__inference-object-Release-7252de8cac52a031bb8e.json",
+					"name" : "scl-machine::inference-object",
+					"projectIndex" : 0
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30
+					],
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"jsonFile" : "directory-.-Release-9ad1a58d4644cf6543fa.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.24"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "problem-solver",
+					"childIndexes" : 
+					[
+						2
+					],
+					"jsonFile" : "directory-problem-solver-Release-b1660935ddecb546b4ab.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.24"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "problem-solver"
+				},
+				{
+					"build" : "problem-solver/cxx",
+					"childIndexes" : 
+					[
+						3,
+						4
+					],
+					"jsonFile" : "directory-problem-solver.cxx-Release-43cef21500c924ff06cf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.24"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "problem-solver/cxx"
+				},
+				{
+					"build" : "problem-solver/cxx/example-module",
+					"jsonFile" : "directory-problem-solver.cxx.example-module-Release-ed2cc7570764955b706c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.24"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "problem-solver/cxx/example-module",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					],
+					"build" : "problem-solver/cxx/camera-module",
+					"jsonFile" : "directory-problem-solver.cxx.camera-module-Release-7cf470810c5dfe5e5a38.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.24"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "problem-solver/cxx/camera-module",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					],
+					"name" : "ostis-example-app",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 4,
+					"id" : "camera-module::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-camera-module-Release-6a9b2ddf9966e9762863.json",
+					"name" : "camera-module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "camera_module-tests::@b1ec9b0224c7545de51f",
+					"jsonFile" : "target-camera_module-tests-Release-8c4a64ad7a9915582a7a.json",
+					"name" : "camera_module-tests",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "example-module::@10d411b2584084775e10",
+					"jsonFile" : "target-example-module-Release-09860cbf5f7dca4ca729.json",
+					"name" : "example-module",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/stasik/ostis-example-app/build/Release",
+		"source" : "/home/stasik/ostis-example-app"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	}
+}

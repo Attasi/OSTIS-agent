@@ -1,0 +1,5 @@
+add_test([=[AgentTest.MinCamerasSuccess]=]  /home/stasik/ostis-example-app/build/Release/bin/camera_module-tests [==[--gtest_filter=AgentTest.MinCamerasSuccess]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[AgentTest.MinCamerasSuccess]=]  PROPERTIES DEF_SOURCE_LINE /home/stasik/ostis-example-app/problem-solver/cxx/camera-module/test/camera_agent_tests.cpp:8 WORKING_DIRECTORY /home/stasik/ostis-example-app/problem-solver/cxx/camera-module/test SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[AgentTest.NoZones]=]  /home/stasik/ostis-example-app/build/Release/bin/camera_module-tests [==[--gtest_filter=AgentTest.NoZones]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[AgentTest.NoZones]=]  PROPERTIES DEF_SOURCE_LINE /home/stasik/ostis-example-app/problem-solver/cxx/camera-module/test/camera_agent_tests.cpp:71 WORKING_DIRECTORY /home/stasik/ostis-example-app/problem-solver/cxx/camera-module/test SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  camera_module-tests_TESTS AgentTest.MinCamerasSuccess AgentTest.NoZones)
